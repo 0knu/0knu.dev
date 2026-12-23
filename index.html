@@ -1,7 +1,15 @@
+Here's the full HTML code with the Adcash library and auto-tag script added right after the charset meta tag in the head, as requested.
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8" />
+    <script id="aclib" type="text/javascript" src="//acscdn.com/script/aclib.js"></script>
+    <script type="text/javascript">
+        aclib.runAutoTag({
+            zoneId: 'cdt5z1oqka',
+        });
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="description" content="0knu - Athanasios Christodoulou | Full Stack Developer Portfolio" />
     <title>0knu | Athanasios Christodoulou</title>
@@ -2559,3 +2567,4 @@
     <script src="/js/track.js"></script>
 </body>
 </html>
+```
